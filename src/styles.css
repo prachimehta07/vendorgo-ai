@@ -1,0 +1,95 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * VendorGo design tokens.
+ * Palette per product brief: cream surface, mature greens, neutral text.
+ * No bright candy colors. No emoji-coded UI.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* surfaces */
+  --background: oklch(0.985 0.003 95);          /* #FAFAF8 */
+  --foreground: oklch(0.17 0 0);                /* #1A1A1A */
+  --card: oklch(1 0 0);                          /* #FFFFFF */
+  --card-foreground: oklch(0.17 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.17 0 0);
+
+  /* brand greens */
+  --primary: oklch(0.508 0.13 142);              /* #2E7D32 */
+  --primary-foreground: oklch(0.985 0.003 95);
+  --secondary: oklch(0.965 0.005 95);
+  --secondary-foreground: oklch(0.17 0 0);
+
+  /* neutrals */
+  --muted: oklch(0.96 0.004 95);
+  --muted-foreground: oklch(0.52 0.02 256);      /* #6B7280 */
+  --accent: oklch(0.93 0.025 142);               /* soft green tint */
+  --accent-foreground: oklch(0.4 0.1 142);
+
+  /* signals */
+  --success: oklch(0.67 0.16 142);               /* #4CAF50 */
+  --warning: oklch(0.74 0.16 65);                /* #F59E0B */
+  --warning-foreground: oklch(0.27 0.06 60);
+  --destructive: oklch(0.58 0.21 28);            /* #DC2626 */
+  --destructive-foreground: oklch(0.985 0.003 95);
+
+  --border: oklch(0.92 0.004 95);
+  --input: oklch(0.92 0.004 95);
+  --ring: oklch(0.508 0.13 142);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* leaflet height helper */
+.leaflet-container { font-family: inherit; }
