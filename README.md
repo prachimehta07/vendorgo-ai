@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🥦 VendorGo AI
+# VendorGo AI
 
 ### AI-Powered Street Vendor Discovery & Food Waste Reduction
 
@@ -15,7 +15,7 @@
 
 ---
 
-## 🧩 The Problem
+## The Problem
 
 Every day, millions of street vendors in Indian cities sell fresh fruits 
 and vegetables with zero digital presence. Customers walk to carts that 
@@ -26,7 +26,7 @@ will spoil overnight. There is no affordable tool built for this segment.
 
 ---
 
-## 💡 The Solution
+## The Solution
 
 VendorGo AI is a mobile-first platform that puts street vendors on the map — literally.
 
@@ -40,7 +40,7 @@ VendorGo AI is a mobile-first platform that puts street vendors on the map — l
 
 ---
 
-## 🤖 AI Features
+## AI Features
 
 **Seasonal Demand Forecasting**
 Vendors ask: *"What should I stock this week?"*
@@ -52,7 +52,7 @@ AI suggests: discount pricing, bundle deals, nearby restaurant bulk sales, donat
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -65,7 +65,7 @@ AI suggests: discount pricing, bundle deals, nearby restaurant bulk sales, donat
 
 ---
 
-## 🚀 Running Locally
+## Running Locally
 
 ### Prerequisites
 - Node.js 18+ 
@@ -110,13 +110,17 @@ Use the **"Customer demo"** or **"Vendor demo"** buttons for instant access.
 
 ---
 
-## 📱 Screenshots
+## Screenshots
+Just to know that this exists.
+<img width="1207" height="671" alt="Screenshot 2026-06-24 195046" src="https://github.com/user-attachments/assets/1b2154a0-1ccd-4fe1-994a-c5467c3f5bb2" />
+<img width="1517" height="757" alt="Screenshot 2026-06-24 181446" src="https://github.com/user-attachments/assets/ef9753e9-c0aa-4020-bb0a-a40f661913e4" />
 
-> Add your screenshots here after capturing them
+
+
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 src/
 
 ├── routes/
@@ -156,7 +160,7 @@ supabase/migrations/           # PostgreSQL schema
 
 ---
 
-## 🌍 SDG Alignment
+## SDG Alignment
 
 | Goal | How |
 |---|---|
@@ -167,7 +171,7 @@ supabase/migrations/           # PostgreSQL schema
 
 ---
 
-## 🔮 Roadmap
+## Roadmap
 
 - [ ] Mobile app (React Native)
 - [ ] WhatsApp notifications for vendors
@@ -175,6 +179,7 @@ supabase/migrations/           # PostgreSQL schema
 - [ ] Bulk buying coordination between vendors
 - [ ] Multi-language support (Hindi, Gujarati, Marathi)
 
+This prototype validates the feasibility of the solution. With further development, VendorGo AI can evolve into a city-scale platform connecting millions of street vendors and customers while reducing food waste across urban communities.
 ---
 
 ## 📄 License
